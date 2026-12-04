@@ -1,2 +1,2 @@
 # TMDB-Movie-Explorer
-For browsing movies using basic api and python
+This is a small program designed by myself to learn about python api. It uses REST APIs to retrieve and browse through movie. Main menu for program navigation is a command line interface.. Thank You...
